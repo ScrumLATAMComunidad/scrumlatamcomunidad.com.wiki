@@ -6,7 +6,7 @@ Skills for collaborate with us:
 
 * git - la guía sencilla https://rogerdudler.github.io/git-guide/index.es.html
 
-* Curso de GIT y GITHUB desde CERO para PRINCIPIANTES de @MoureDev https://www.youtube.com/watch?v=3GymExBkKjE
+* Curso de GIT y GITHUB desde CERO para PRINCIPIANTES de [@MoureDev](https://github.com/MoureDev) https://www.youtube.com/watch?v=3GymExBkKjE
 
 ## Website Backend
 
