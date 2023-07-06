@@ -43,3 +43,5 @@ Acá se llevara información sobre los requerimientos para el registro de patroc
 ### Comportamientos:
 
 Por los momentos no posee comportamientos personalizados
+
+![clase_Patrocinante](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/assets/132786011/df3b4213-df23-4765-a34a-1819d6548303)
