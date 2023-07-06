@@ -2,6 +2,8 @@ Acá se encontrara información sobre los requerimientos para el registro de mie
 
 # Estructura de Datos
 
+### Miembro
+
 * Nombre, tipo texto, obligatorio.
 
 * Apellido, tipo texto, obligatorio.
