@@ -26,16 +26,16 @@ Acá se llevara información sobre los requerimientos para el registro de patroc
 
 ### Atributos:
 
-- **Tipo de Patrocinante**.
+- **tipo**
 
-- **Nombre**.
+- **nombre**
 
-- **Logotipo o Foto**.
+- **logotipo**
 
-- **Descripción**.
+- **descripcion**
 
-- **Enlace Web**.
+- **url**
 
-- **Correo electrónico**.
+- **email**
 
-- **Teléfono de contacto**.
+- **telefono**
