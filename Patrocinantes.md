@@ -39,3 +39,7 @@ Acá se llevara información sobre los requerimientos para el registro de patroc
 - **#email**: str
 
 - **#telefono**: int
+
+### Comportamientos:
+
+Por los momentos no posee comportamientos personalizados
