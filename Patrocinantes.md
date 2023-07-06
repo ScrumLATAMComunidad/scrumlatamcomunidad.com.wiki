@@ -4,11 +4,11 @@ Acá se llevara información sobre los requerimientos para el registro de patroc
 
 ### Patrocinante
 
-- **Tipo de Patrocinante** (Empresa o Persona), Tipo seleccion simple, tipo texto, obligatorio.
+- **Tipo de Patrocinante** (Empresa o Persona), Tipo selección simple, tipo texto, obligatorio.
 
 - **Nombre**, tipo texto, obligatorio.
 
-- **Logo o Foto**, Tipo imagen (jpg o png), tamaño maximo de 220x220, obligatorio.
+- **Logotipo o Foto**, Tipo imagen (jpg o png), tamaño máximo de 220x220 pixeles, obligatorio.
 
 - **Descripción**, tipo texto, obligatorio.
 
