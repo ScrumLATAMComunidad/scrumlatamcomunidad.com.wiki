@@ -26,16 +26,16 @@ Acá se llevara información sobre los requerimientos para el registro de patroc
 
 ### Atributos:
 
-- **tipo**
+- **+tipo**
 
-- **nombre**
+- **+nombre**
 
-- **logotipo**
+- **+logotipo**
 
-- **descripcion**
+- **+descripcion**
 
-- **url**
+- **+url**
 
-- **email**
+- **#email**
 
-- **telefono**
+- **#telefono**
