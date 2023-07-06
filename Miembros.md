@@ -2,7 +2,7 @@ Acá se encontrara información sobre los requerimientos para el registro de mie
 
 # Estructura de Datos
 
-### Miembro
+### Miembros
 
 * Nombre, tipo texto, obligatorio.
 
@@ -21,7 +21,7 @@ Acá se encontrara información sobre los requerimientos para el registro de mie
 # Diagrama de Clase
 
 ### Clase:
-* Miembro
+* Miembros
 
 ###  Atributos:
 +nombre: str
