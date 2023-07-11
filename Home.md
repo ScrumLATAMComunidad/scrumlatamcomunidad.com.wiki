@@ -12,3 +12,6 @@ Skills for collaborate with us:
 
 * [Stack de desarrollo](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/wiki/Stack-de-desarrollo)
 
+## Diseño UX UI
+
+* [Diseño UX UI](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/wiki/Dise%C3%B1o-UX-UI)
