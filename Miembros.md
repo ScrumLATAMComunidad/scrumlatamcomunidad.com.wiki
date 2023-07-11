@@ -38,7 +38,7 @@ Acá se encontrara información sobre los requerimientos para el registro de mie
 
 ### Comportamientos:
 
-Por los momentos no posee comportamientos personalizados
+Por el momento no posee comportamientos personalizados
 
 ![image](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/assets/10691487/de4e50f3-5f52-4be4-a3d2-69001e5523aa)
 
