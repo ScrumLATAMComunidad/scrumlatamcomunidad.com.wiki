@@ -10,5 +10,5 @@ Skills for collaborate with us:
 
 ## Desarrollo
 
-* Stack de desarrollo[Stack de desarrollo](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/wiki/Home)
+* [Stack de desarrollo](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/wiki/Stack-de-desarrollo)
 
