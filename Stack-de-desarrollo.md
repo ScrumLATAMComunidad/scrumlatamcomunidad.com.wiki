@@ -14,6 +14,8 @@ A continuación se describe el stack de desarrollo:
 
 ## Website Frontend
 
+* Volto https://6.docs.plone.org/volto/
+
 * JavaScript https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
 * React https://es.react.dev/
