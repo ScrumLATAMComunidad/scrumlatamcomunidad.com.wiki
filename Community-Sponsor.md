@@ -22,26 +22,26 @@ Acá se llevara información sobre los requerimientos para el registro de patroc
 
 ### Clase:
 
-- **Patrocinante**
+- **![CommunitySponsor](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/assets/132786011/104a4620-d09b-4ef4-84f3-fa19d1bdbc1b)**
 
 ### Atributos:
 
-- **+tipo**: str
+- **+name**: str
 
-- **+nombre**: str
+- **+information**: str
 
-- **+logotipo**: file
+- **+logo_photo**: file
 
-- **+descripcion**: str
+- **+type**: str
 
-- **+url**: str
+- **+website**: str
 
 - **#email**: str
 
-- **#telefono**: int
+- **#phone**: int
 
 ### Comportamientos:
 
 Por los momentos no posee comportamientos personalizados
 
-![clase_Patrocinante](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/assets/132786011/df3b4213-df23-4765-a34a-1819d6548303)
+![CommunitySponsor](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/assets/132786011/08eff710-d7c0-439a-bda2-cd2621715a3b)
