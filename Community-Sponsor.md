@@ -22,7 +22,7 @@ Acá se llevara información sobre los requerimientos para el registro de patroc
 
 ### Clase:
 
-- **![CommunitySponsor](https://github.com/ScrumLATAMComunidad/scrumlatamcomunidad.com/assets/132786011/104a4620-d09b-4ef4-84f3-fa19d1bdbc1b)**
+- **CommunitySponsor**
 
 ### Atributos:
 
